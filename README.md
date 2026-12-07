@@ -1,7 +1,7 @@
 <h1 align="center">🐍 100 Python Projects</h1>
 
 <p align="center">
-  100 projects built while completing <b>100 Days of Code: The Complete Python Pro Bootcamp</b>,<br>
+  100 projects built while completing <b>100 Days of Code: The Complete Python Pro Bootcamp by khushanksurkar69-tech</b>,<br>
   from simple console games to bots, Flask web apps and data analysis.
 </p>
 
